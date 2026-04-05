@@ -11,8 +11,8 @@ Built with Node.js, Express.js, and MongoDB.
 Clone the repo and install dependencies:
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone "https://github.com/Vishu152003/financeDashboard-backend"
+cd financeDashboard-backend
 npm install
 ```
 
